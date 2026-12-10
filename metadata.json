@@ -1,0 +1,8 @@
+{
+  "name": "Vantage",
+  "description": "A modern, responsive social media platform for sharing photography, connecting with creators, and discovering community stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
